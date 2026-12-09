@@ -1,0 +1,4 @@
+git is a version control tool. it means changes track to be file or code.
+github  is the remote repository.
+
+
